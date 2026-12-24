@@ -6,8 +6,8 @@ Visit our website: [GradientAIML.tech](https://gradientclub.com)
 
 ## About
 - **Designed and managed by:**
-  - [**Pranav Veeraghanta**], Tech Head- Core25
-  - [**Fasi & Rahul**], Tech Heads- Core26
+  - [**Pranav Veeraghanta**](https://beyondmebtw.com), Tech Head- Core25
+  - [**Fasi**](https://github.com/fasi-0p) & [**Rahul**](https://github.com/RahulH007), Tech Heads- Core26
 
 Feel free to explore, use, or contribute to the code in this repository. Contributions are welcome!
 
